@@ -16,6 +16,121 @@ Eclipse或者其他IDE都是可以的，但您至少应该了解一种。
 WebUI测试，必然是离不开元素定位的。能够熟练地使用浏览器调试工具来获取元素定位信息是做自动化测试的基础。
 # 入门
 步骤如下：
-1. 编写元素定位XML配置
-2. 编写Page类
-3. 编写测试类
+1. 配置Spring配置文件
+2. 编写元素定位XML配置
+3. 编写Page类
+4. 编写测试类
+## Spring配置
+````xml
+<?xml version="1.0" encoding="UTF-8"?>
+<p:beans xmlns:p="http://www.springframework.org/schema/beans"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xsi:schemaLocation="http://www.springframework.org/schema/context
+	http://www.springframework.org/schema/context/spring-context-3.0.xsd>
+	<!-- 这里配置Page类所在的包，不然框架讲无法找到对应的类 -->
+	<context:component-scan base-package="org.suren.autotest.test.page"></context:component-scan>
+</p:beans>
+````
+## 元素定位
+```xml
+<suren:autotest>
+	<suren:engine />
+	<suren:pages>
+		<suren:page class="org.suren.autotest.test.page.BaiduHomePage" url="https://www.baidu.com/">
+			<suren:field name="keyword" byId="kw" />
+			<suren:field name="searchBut" byId="su" />
+		</suren:page>
+	</suren:pages>
+</suren:autotest>
+```
+## Page类
+```java
+package org.suren.autotest.test.page;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
+import org.suren.autotest.web.framework.core.ui.Button;
+import org.suren.autotest.web.framework.core.ui.Text;
+import org.suren.autotest.web.framework.page.Page;
+
+/**
+ * 逻辑页面，包含页面中需要定位的元素信息</br>
+ * Text是文本框、文本域</br>
+ * Button是按钮，可以是a标签或者input标签类型为button的以及其他所有可以电机的元素</br>
+ * Selector是下拉列表</br>
+ * 类上必须加Component，属性上必须加Autowired注解</br>
+ * 所有的属性必须添加对应的getter和setter方法</br>
+ * 另外，框架提供了工具类用于根据baidu.xml来生成当前Page类的方法，具体请查看code工程
+ * @author suren
+ * @date 2016年12月13日 下午7:57:44
+ */
+@Component
+public class BaiduHomePage extends Page {
+	@Autowired
+	private Text keyword;
+	@Autowired
+	private Button searchBut;
+	public Text getKeyword() {
+		return keyword;
+	}
+	public void setKeyword(Text keyword) {
+		this.keyword = keyword;
+	}
+	public Button getSearchBut() {
+		return searchBut;
+	}
+	public void setSearchBut(Button searchBut) {
+		this.searchBut = searchBut;
+	}
+}
+````
+## 测试类
+```java
+package org.suren.autotest.test;
+
+import java.io.IOException;
+
+import org.dom4j.DocumentException;
+import org.suren.autotest.test.page.BaiduHomePage;
+import org.suren.autotest.web.framework.settings.SettingUtil;
+import org.xml.sax.SAXException;
+
+/**
+ * AutoTest框架的一个简单示例</br>
+ * baidu.xml主要包含元素定位信息的描述</br>
+ * applicationContext.xml配置了Page类所在的包（package）</br>
+ * Page类BaiduHomePage是一个逻辑的页面对象，包括页面中需要定位的元素
+ * @author suren
+ * @date 2016年12月13日 下午7:52:06
+ */
+public class Test {
+
+	/**
+	 * 入口函数
+	 * @param args
+	 * @throws IOException
+	 * @throws DocumentException
+	 * @throws SAXException
+	 * @throws InterruptedException
+	 */
+	public static void main(String[] args) throws IOException, DocumentException,
+		SAXException, InterruptedException {
+		SettingUtil util = new SettingUtil();
+		util.readFromClassPath("baidu.xml"); //加载元素定位配置文件
+		
+		//获取Page类，然后获取对应的元素，再进行操作
+		BaiduHomePage baiduHomePage = util.getPage(BaiduHomePage.class);
+		baiduHomePage.open(); //打开baidu.xml配置文件中配置的页面地址
+		baiduHomePage.getKeyword().setValue("selenium"); //告诉框架文本框要填充的值
+		baiduHomePage.getKeyword().fillValue(); //向文本框中填充值
+		baiduHomePage.getSearchBut().click(); //点击搜索按钮
+		
+		Thread.sleep(3000);
+		
+		util.close(); //关闭框架
+	}
+}
+```
+以上示例的[源代码](https://github.com/LinuxSuRen/phoenix.autotest.demo/tree/master/simple)
+# 参考
+[更多示例](https://github.com/LinuxSuRen/phoenix.autotest.demo)
