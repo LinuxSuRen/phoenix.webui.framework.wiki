@@ -28,7 +28,7 @@ WebUI测试，必然是离不开元素定位的。能够熟练地使用浏览器
 	xsi:schemaLocation="http://www.springframework.org/schema/context
 	http://www.springframework.org/schema/context/spring-context-3.0.xsd>
 	<!-- 这里配置Page类所在的包，不然框架讲无法找到对应的类 -->
-	<context:component-scan base-package="org.suren.autotest.test.page"></context:component-scan>
+	<context:component-scan base-package="org.suren.autotest.test.page" />
 </p:beans>
 ````
 ## 元素定位
@@ -36,7 +36,8 @@ WebUI测试，必然是离不开元素定位的。能够熟练地使用浏览器
 <suren:autotest>
 	<suren:engine />
 	<suren:pages>
-		<suren:page class="org.suren.autotest.test.page.BaiduHomePage" url="https://www.baidu.com/">
+		<suren:page class="org.suren.autotest.test.page.BaiduHomePage"
+				url="https://www.baidu.com/">
 			<suren:field name="keyword" byId="kw" />
 			<suren:field name="searchBut" byId="su" />
 		</suren:page>
