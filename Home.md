@@ -14,7 +14,8 @@
 Eclipse或者其他IDE都是可以的，但您至少应该了解一种。
 * 元素定位方法
 WebUI测试，必然是离不开元素定位的。能够熟练地使用浏览器调试工具来获取元素定位信息是做自动化测试的基础。  
-如果您对自动化测试感兴趣，但是现在还不了解Selenium的话，这里给您提供一篇[学习建议](http://surenpi.com/2016/04/28/selenium_learning_advise/)
+
+如果您对自动化测试感兴趣，但是现在还不了解Selenium的话，这里给您提供一篇[学习建议](http://surenpi.com/2016/04/28/selenium_learning_advise/)。
 # 入门
 步骤如下：
 1. 创建工程
