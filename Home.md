@@ -54,6 +54,7 @@ WebUI测试，必然是离不开元素定位的。能够熟练地使用浏览器
 	</suren:pages>
 </suren:autotest>
 ```
+以上的配置文件baidu.xml，要放置在src根目录中。
 ## Page类
 ```java
 package org.suren.autotest.test.page;
