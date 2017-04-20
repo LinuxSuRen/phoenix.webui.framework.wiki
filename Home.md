@@ -40,6 +40,7 @@ WebUI测试，必然是离不开元素定位的。能够熟练地使用浏览器
 	<context:component-scan base-package="org.suren.autotest.test.page" />
 </p:beans>
 ````
+以上的配置文件applicationContext.xml，要放置在src根目录中。
 ## 元素定位
 ```xml
 <suren:autotest>
