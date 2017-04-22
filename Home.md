@@ -35,7 +35,7 @@ WebUI测试，必然是离不开元素定位的。能够熟练地使用浏览器
 <p:beans xmlns:p="http://www.springframework.org/schema/beans"
 	xmlns:context="http://www.springframework.org/schema/context"
 	xsi:schemaLocation="http://www.springframework.org/schema/context
-	http://www.springframework.org/schema/context/spring-context-3.0.xsd>
+	http://www.springframework.org/schema/context/spring-context-3.0.xsd">
 	<!-- 这里配置Page类所在的包，不然框架讲无法找到对应的类 -->
 	<context:component-scan base-package="org.suren.autotest.test.page" />
 </p:beans>
