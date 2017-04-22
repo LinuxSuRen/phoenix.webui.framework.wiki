@@ -50,7 +50,7 @@ WebUI测试，必然是离不开元素定位的。能够熟练地使用浏览器
 <?xml version="1.0" encoding="UTF-8"?>
 <suren:autotest xmlns:suren="http://surenpi.com"
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-	xsi:schemaLocation="http://surenpi.com http://autotest.surenpi.com/ ">
+	xsi:schemaLocation="http://surenpi.com http://surenpi.com/schema/autotest/autotest.web.framework.xsd ">
 	<suren:engine />
 	<suren:pages>
 		<suren:page class="org.suren.autotest.test.page.BaiduHomePage"
