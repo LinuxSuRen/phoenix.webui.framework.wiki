@@ -33,8 +33,11 @@ WebUI测试，必然是离不开元素定位的。能够熟练地使用浏览器
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
 <p:beans xmlns:p="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xmlns:context="http://www.springframework.org/schema/context"
-	xsi:schemaLocation="http://www.springframework.org/schema/context
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans-3.0.xsd
+	http://www.springframework.org/schema/context
 	http://www.springframework.org/schema/context/spring-context-3.0.xsd">
 	<!-- 这里配置Page类所在的包，不然框架讲无法找到对应的类 -->
 	<context:component-scan base-package="org.suren.autotest.test.page" />
@@ -43,7 +46,10 @@ WebUI测试，必然是离不开元素定位的。能够熟练地使用浏览器
 以上的配置文件applicationContext.xml，要放置在src根目录中。
 ## 元素定位
 ```xml
-<suren:autotest>
+<?xml version="1.0" encoding="UTF-8"?>
+<suren:autotest xmlns:suren="http://surenpi.com"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://surenpi.com http://autotest.surenpi.com/ ">
 	<suren:engine />
 	<suren:pages>
 		<suren:page class="org.suren.autotest.test.page.BaiduHomePage"
