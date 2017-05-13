@@ -34,7 +34,7 @@ WebUI测试，必然是离不开元素定位的。能够熟练地使用浏览器
 	<version>1.0.2-20170422</version>
 </dependency>
 ````
-如果只是要用简单的Java工程的话，可以从下面的QQ群里下载编译好的jar文件，加入到classpath中即可。
+如果只是要用简单的Java工程的话，可以从下面的QQ群里下载编译好的autotest.web.framework.dist-*.jar文件，加入到classpath中即可。
 
 ## Spring配置
 ````xml
