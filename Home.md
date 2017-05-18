@@ -50,7 +50,7 @@ WebUI测试，必然是离不开元素定位的。能够熟练地使用浏览器
 	<context:component-scan base-package="org.suren.autotest.test.page" />
 </p:beans>
 ````
-以上的配置文件applicationContext.xml，要放置在src根目录中。注意：该文件名固定，不允许自定义。
+以上的配置文件applicationContext.xml，要放置在src（如果是maven项目的话，则是src/main/resources或者src/main/java）根目录中。注意：该文件名固定，不允许自定义。
 
 ## 元素定位
 ```xml
@@ -69,7 +69,7 @@ WebUI测试，必然是离不开元素定位的。能够熟练地使用浏览器
 	</suren:pages>
 </suren:autotest>
 ```
-以上的配置文件baidu.xml，要放置在src根目录中。
+以上的配置文件baidu.xml，要放置在src（如果是maven项目的话，则是src/main/resources或者src/main/java）根目录中。
 ## Page类
 ```java
 package org.suren.autotest.test.page;
