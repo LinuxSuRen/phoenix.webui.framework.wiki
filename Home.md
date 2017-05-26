@@ -158,6 +158,7 @@ public class Test {
 	}
 }
 ```
-以上示例的[源代码](https://github.com/LinuxSuRen/phoenix.autotest.demo/tree/master/simple)
+以上示例的[源代码](https://github.com/LinuxSuRen/phoenix.autotest.demo/tree/master/simple)  
+通过上面一个简单的入门示例，您应该已经可以了解到本框架的大致使用流程，但这距离企业级产品（项目）中的自动化测试还是有一段距离的。后面的内容，将会介绍如何使用框架的数据源和强大的参数化功能，来达到降低维护脚本成本的目标。请点击[《下一章，数据源》](https://github.com/LinuxSuRen/phoenix.webui.framework/wiki/%E6%95%B0%E6%8D%AE%E6%BA%90)
 # 参考
 [更多示例](https://github.com/LinuxSuRen/phoenix.autotest.demo)
