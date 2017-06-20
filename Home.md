@@ -162,8 +162,9 @@ public class Test {
 通过上面一个简单的入门示例，您应该已经可以了解到本框架的大致使用流程，但这距离企业级产品（项目）中的自动化测试还是有一段距离的。后面的内容，将会介绍如何使用框架的数据源和强大的参数化功能，来达到降低维护脚本成本的目标。请点击[《下一章，数据源》](https://github.com/LinuxSuRen/phoenix.webui.framework/wiki/%E6%95%B0%E6%8D%AE%E6%BA%90)。  
 上面的入门教程，是采用配置文件描述的方式。如果您更加偏爱Java注解类的方式，则可以直接查看框架提供的[注解化功能](https://github.com/LinuxSuRen/phoenix.webui.framework/wiki/%E6%B3%A8%E8%A7%A3%E5%8C%96)  
 
-* [自动化测试模块化](http://surenpi.com/2017/06/19/autotest_module/)
-* [自动化测试课程](http://surenpi.com/2017/06/19/autotest_class/)
+* [自动化测试~模块化](http://surenpi.com/2017/06/19/autotest_module/)
+* [自动化测试~课程](http://surenpi.com/2017/06/19/autotest_class/)
+* [自动化测试~参数化](http://surenpi.com/2017/06/20/autotest_parameter/)
 
 # 参考
 [更多示例](https://github.com/LinuxSuRen/phoenix.autotest.demo)
