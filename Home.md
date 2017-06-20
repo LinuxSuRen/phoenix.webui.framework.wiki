@@ -165,6 +165,7 @@ public class Test {
 * [自动化测试~模块化](http://surenpi.com/2017/06/19/autotest_module/)
 * [自动化测试~课程](http://surenpi.com/2017/06/19/autotest_class/)
 * [自动化测试~参数化](http://surenpi.com/2017/06/20/autotest_parameter/)
+* [自动化测试~数据源](http://surenpi.com/2017/06/20/autotest_datasource/)
 
 # 参考
 [更多示例](https://github.com/LinuxSuRen/phoenix.autotest.demo)
