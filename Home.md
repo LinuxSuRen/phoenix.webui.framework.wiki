@@ -163,6 +163,7 @@ public class Test {
 上面的入门教程，是采用配置文件描述的方式。如果您更加偏爱Java注解类的方式，则可以直接查看框架提供的[注解化功能](https://github.com/LinuxSuRen/phoenix.webui.framework/wiki/%E6%B3%A8%E8%A7%A3%E5%8C%96)  
 
 * [自动化测试~模块化](http://surenpi.com/2017/06/19/autotest_module/)
+* [自动化测试~报告](http://surenpi.com/2017/06/21/autotest_report/)
 * [自动化测试~课程](http://surenpi.com/2017/06/19/autotest_class/)
 * [自动化测试~参数化](http://surenpi.com/2017/06/20/autotest_parameter/)
 * [自动化测试~数据源](http://surenpi.com/2017/06/20/autotest_datasource/)
