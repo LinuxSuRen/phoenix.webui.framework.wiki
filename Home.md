@@ -26,7 +26,7 @@ WebUI测试，必然是离不开元素定位的。能够熟练地使用浏览器
 5. 编写测试类
 
 ## 创建工程
-可以根据您的习惯来选择Java工程或者Maven工程。如果是Maven工程的话，请添加如下依赖：  
+可以根据您的习惯来新建Java工程或者Maven工程。如果是Maven工程的话，请添加如下依赖：  
 ````xml
 <dependency>
 	<groupId>com.surenpi.autotest</groupId>
@@ -34,7 +34,7 @@ WebUI测试，必然是离不开元素定位的。能够熟练地使用浏览器
 	<version>1.0.2-20170422</version>
 </dependency>
 ````
-如果只是要用简单的Java工程的话，可以从下面的QQ群里下载编译好的autotest.web.framework.dist-*.jar文件，加入到classpath中即可。
+我推荐使用Maven工程，不建议从Github上clone出工程源码来直接修改。
 
 ## Spring配置
 ````xml
