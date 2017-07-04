@@ -26,7 +26,7 @@ WebUI测试，必然是离不开元素定位的。能够熟练地使用浏览器
 5. 编写测试类
 
 ## 创建工程
-可以根据您的习惯来新建Java工程或者Maven工程。如果是Maven工程的话，请添加如下依赖：  
+可以根据您的习惯来新建Java工程或者Maven工程。如果是Maven工程的话，请添加如下依赖（最新版本[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.surenpi.autotest/autotest.web.framework/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.surenpi.autotest/autotest.web.framework)）：  
 ````xml
 <dependency>
 	<groupId>com.surenpi.autotest</groupId>
